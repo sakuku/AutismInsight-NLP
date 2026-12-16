@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "train": 597,
+    "validation": 128,
+    "test_reserved": 128
+  },
+  "class_counts": {
+    "train": {
+      "Genetics": 116,
+      "Immunology": 97,
+      "Interventions": 165,
+      "Metabolism": 111,
+      "Neuroscience": 108
+    },
+    "validation": {
+      "Genetics": 25,
+      "Immunology": 21,
+      "Interventions": 35,
+      "Metabolism": 24,
+      "Neuroscience": 23
+    }
+  },
+  "train_validation_exact_normalized_abstract_overlap": 0,
+  "all_three_splits_pmid_disjoint": true,
+  "test_text_and_labels_read": false,
+  "sha256": {
+    "train": "4e3c855fbfe07831940eb18b524cc23cfec1fea398d938083b18080674069af0",
+    "validation": "93df31d206eb611557ea4c08058f22ac9473d2ab24a64e476f2361930118d211"
+  },
+  "input_column": "Abstract",
+  "text_preprocessing": "No manual normalization; Hugging Face uncased tokenizer. Title and annotation metadata excluded.",
+  "near_duplicate_audit_performed": false,
+  "tokenization": {
+    "train": {
+      "median_tokens": 270.0,
+      "truncated_articles": 320,
+      "max_length": 256
+    },
+    "validation": {
+      "median_tokens": 245.5,
+      "truncated_articles": 62,
+      "max_length": 256
+    }
+  }
+}

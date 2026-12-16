@@ -1,0 +1,11 @@
+{
+  "original_file": "D:\\Natural Lang\\AutismInsight_NLP\\Data\\autisminsight_label_review.csv",
+  "annotations_file": "D:\\Natural Lang\\AutismInsight_NLP\\Data\\Processed\\all_annotations_team_confirmed.csv",
+  "original_unique": 956,
+  "annotations_unique": 957,
+  "duplicate_annotation_pmids": 0,
+  "only_in_annotations": 44,
+  "only_in_original": 43,
+  "status": "REVIEW_REQUIRED",
+  "note": "A discrepancy does not automatically mean the added article is invalid; document the provenance before any removal."
+}

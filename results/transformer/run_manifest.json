@@ -1,0 +1,33 @@
+{
+  "python": "3.13.2",
+  "platform": "macOS-15.7.2-arm64-arm-64bit-Mach-O",
+  "device": "cpu",
+  "packages": {
+    "torch": "2.9.1",
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.36.0",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.7.0",
+    "numpy": "2.3.0",
+    "pandas": "2.3.0",
+    "scikit-learn": "1.7.0",
+    "matplotlib": "3.10.3"
+  },
+  "config": {
+    "model_name": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "seed": 42,
+    "epochs": 4,
+    "learning_rate": 3e-05,
+    "max_length": 256,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "cpu_threads": 4
+  },
+  "source_commit": "d3edac0d1d74f4577aab40bd1a8636c47abadd9d",
+  "baseline_matches_recorded_accuracy": true,
+  "deterministic_algorithms": "enabled with warnings; bitwise reproducibility across hardware not guaranteed"
+}

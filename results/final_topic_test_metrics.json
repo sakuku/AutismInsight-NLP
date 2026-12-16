@@ -1,0 +1,198 @@
+{
+  "evaluation_split": "test",
+  "n_test": 128,
+  "provenance_status": "REVIEW_REQUIRED",
+  "source_drift_acknowledged": true,
+  "TF-IDF_LogReg": {
+    "n_test": 128,
+    "accuracy": 0.8125,
+    "macro_f1": 0.8071663677443045,
+    "weighted_f1": 0.8118175996989532,
+    "correct": 104,
+    "classification_report": {
+      "Genetics": {
+        "precision": 0.9090909090909091,
+        "recall": 0.8,
+        "f1-score": 0.851063829787234,
+        "support": 25.0
+      },
+      "Immunology": {
+        "precision": 0.8,
+        "recall": 0.7619047619047619,
+        "f1-score": 0.7804878048780488,
+        "support": 21.0
+      },
+      "Interventions": {
+        "precision": 0.8,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.8421052631578947,
+        "support": 36.0
+      },
+      "Metabolism": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8695652173913043,
+        "f1-score": 0.851063829787234,
+        "support": 23.0
+      },
+      "Neuroscience": {
+        "precision": 0.7272727272727273,
+        "recall": 0.6956521739130435,
+        "f1-score": 0.7111111111111111,
+        "support": 23.0
+      },
+      "accuracy": 0.8125,
+      "macro avg": {
+        "precision": 0.8139393939393939,
+        "recall": 0.8032022084195998,
+        "f1-score": 0.8071663677443045,
+        "support": 128.0
+      },
+      "weighted avg": {
+        "precision": 0.8142282196969697,
+        "recall": 0.8125,
+        "f1-score": 0.8118175996989532,
+        "support": 128.0
+      }
+    },
+    "confusion_labels": [
+      "Genetics",
+      "Immunology",
+      "Interventions",
+      "Metabolism",
+      "Neuroscience"
+    ],
+    "confusion_matrix": [
+      [
+        20,
+        0,
+        2,
+        0,
+        3
+      ],
+      [
+        1,
+        16,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        32,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        20,
+        2
+      ],
+      [
+        1,
+        0,
+        3,
+        3,
+        16
+      ]
+    ]
+  },
+  "DistilBERT": {
+    "n_test": 128,
+    "accuracy": 0.84375,
+    "macro_f1": 0.8392644193183276,
+    "weighted_f1": 0.8453121171281549,
+    "correct": 108,
+    "classification_report": {
+      "Genetics": {
+        "precision": 0.8571428571428571,
+        "recall": 0.96,
+        "f1-score": 0.9056603773584906,
+        "support": 25.0
+      },
+      "Immunology": {
+        "precision": 0.6785714285714286,
+        "recall": 0.9047619047619048,
+        "f1-score": 0.7755102040816326,
+        "support": 21.0
+      },
+      "Interventions": {
+        "precision": 0.9666666666666667,
+        "recall": 0.8055555555555556,
+        "f1-score": 0.8787878787878788,
+        "support": 36.0
+      },
+      "Metabolism": {
+        "precision": 0.8095238095238095,
+        "recall": 0.7391304347826086,
+        "f1-score": 0.7727272727272727,
+        "support": 23.0
+      },
+      "Neuroscience": {
+        "precision": 0.9047619047619048,
+        "recall": 0.8260869565217391,
+        "f1-score": 0.8636363636363636,
+        "support": 23.0
+      },
+      "accuracy": 0.84375,
+      "macro avg": {
+        "precision": 0.8433333333333334,
+        "recall": 0.8471069703243617,
+        "f1-score": 0.8392644193183276,
+        "support": 128.0
+      },
+      "weighted avg": {
+        "precision": 0.8586495535714286,
+        "recall": 0.84375,
+        "f1-score": 0.8453121171281549,
+        "support": 128.0
+      }
+    },
+    "confusion_labels": [
+      "Genetics",
+      "Immunology",
+      "Interventions",
+      "Metabolism",
+      "Neuroscience"
+    ],
+    "confusion_matrix": [
+      [
+        24,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        19,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        5,
+        29,
+        2,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        17,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        1,
+        19
+      ]
+    ]
+  }
+}

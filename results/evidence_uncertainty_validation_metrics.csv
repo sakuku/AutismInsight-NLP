@@ -1,0 +1,5 @@
+task,model,accuracy,macro_f1,weighted_f1,n_val
+Finding_Type,TFIDF+LogReg,0.867,0.866,0.867,30
+Finding_Type,majority-class floor,0.467,0.318,0.297,30
+Uncertainty,TFIDF+LogReg,0.833,0.824,0.829,30
+Uncertainty,majority-class floor,0.567,0.362,0.41,30

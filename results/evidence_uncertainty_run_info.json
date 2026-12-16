@@ -1,0 +1,12 @@
+{
+  "random_seed": 42,
+  "sklearn": "1.9.1",
+  "n_train": 138,
+  "n_val": 30,
+  "n_test": 29,
+  "merges": [
+    "Dropped 1 row(s) outside the modeled classes (e.g. 'Other')",
+    "Finding_Type: Synthesis + Narrative_Review -> Review",
+    "Uncertainty: Inconclusive -> Hedged"
+  ]
+}

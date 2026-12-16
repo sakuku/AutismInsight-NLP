@@ -1,0 +1,10 @@
+{
+  "saved_model_reload": "passed",
+  "validation_predictions_matched": 128,
+  "probabilities_matched_within_1e_5": true,
+  "all_summary_metrics_recomputed": true,
+  "confusion_matrix_total_and_diagonal_verified": true,
+  "checkpoint_selection_verified": true,
+  "dataset_hashes_unchanged": true,
+  "test_evaluated": false
+}

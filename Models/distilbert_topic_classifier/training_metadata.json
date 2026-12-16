@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "model": "DistilBERT (full fine-tuning)",
+    "pretrained_model": "distilbert/distilbert-base-uncased",
+    "pretrained_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "training_articles": 597,
+    "validation_articles": 128,
+    "test_articles_reserved": 128,
+    "evaluation_split": "validation",
+    "selected_epoch": 4,
+    "selection_metric": "validation macro-F1; ties resolved by lower validation loss",
+    "validation_accuracy": 0.859375,
+    "accuracy": 0.859375,
+    "macro_precision": 0.8539580419580419,
+    "macro_recall": 0.8602650103519668,
+    "macro_f1": 0.8555072297255217,
+    "weighted_precision": 0.866954763986014,
+    "weighted_recall": 0.859375,
+    "weighted_f1": 0.8612080418873721,
+    "random_seed": 42,
+    "training_seconds": 351.92573695899046,
+    "test_evaluated": false,
+    "config": {
+      "model_name": "distilbert/distilbert-base-uncased",
+      "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+      "seed": 42,
+      "epochs": 4,
+      "learning_rate": 3e-05,
+      "max_length": 256,
+      "batch_size": 8,
+      "gradient_accumulation_steps": 2,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "cpu_threads": 4
+    }
+  },
+  "dataset_sha256": {
+    "train": "4e3c855fbfe07831940eb18b524cc23cfec1fea398d938083b18080674069af0",
+    "validation": "93df31d206eb611557ea4c08058f22ac9473d2ab24a64e476f2361930118d211"
+  },
+  "source_commit": "d3edac0d1d74f4577aab40bd1a8636c47abadd9d"
+}

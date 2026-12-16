@@ -1,0 +1,96 @@
+{
+  "Finding_Type": {
+    "n_test": 29,
+    "accuracy": 0.7931034482758621,
+    "macro_f1": 0.6847826086956521,
+    "weighted_f1": 0.8058470764617691,
+    "report": {
+      "Primary_Study": {
+        "precision": 0.42857142857142855,
+        "recall": 0.6,
+        "f1-score": 0.5,
+        "support": 5.0
+      },
+      "Review": {
+        "precision": 0.9090909090909091,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8695652173913043,
+        "support": 24.0
+      },
+      "accuracy": 0.7931034482758621,
+      "macro avg": {
+        "precision": 0.6688311688311688,
+        "recall": 0.7166666666666667,
+        "f1-score": 0.6847826086956521,
+        "support": 29.0
+      },
+      "weighted avg": {
+        "precision": 0.8262427227944469,
+        "recall": 0.7931034482758621,
+        "f1-score": 0.8058470764617691,
+        "support": 29.0
+      }
+    },
+    "confusion_labels": [
+      "Primary_Study",
+      "Review"
+    ],
+    "confusion_matrix": [
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        20
+      ]
+    ]
+  },
+  "Uncertainty": {
+    "n_test": 29,
+    "accuracy": 0.8275862068965517,
+    "macro_f1": 0.7919655667144907,
+    "weighted_f1": 0.8424281403057438,
+    "report": {
+      "Hedged": {
+        "precision": 1.0,
+        "recall": 0.782608695652174,
+        "f1-score": 0.8780487804878049,
+        "support": 23.0
+      },
+      "Strong": {
+        "precision": 0.5454545454545454,
+        "recall": 1.0,
+        "f1-score": 0.7058823529411765,
+        "support": 6.0
+      },
+      "accuracy": 0.8275862068965517,
+      "macro avg": {
+        "precision": 0.7727272727272727,
+        "recall": 0.8913043478260869,
+        "f1-score": 0.7919655667144907,
+        "support": 29.0
+      },
+      "weighted avg": {
+        "precision": 0.9059561128526646,
+        "recall": 0.8275862068965517,
+        "f1-score": 0.8424281403057438,
+        "support": 29.0
+      }
+    },
+    "confusion_labels": [
+      "Hedged",
+      "Strong"
+    ],
+    "confusion_matrix": [
+      [
+        18,
+        5
+      ],
+      [
+        0,
+        6
+      ]
+    ]
+  }
+}
